@@ -1,0 +1,126 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "PUFF LAB ADMIN" [ref=e4] [cursor=pointer]:
+        - /url: index.html
+      - generic [ref=e5]:
+        - link "К сайту" [ref=e6] [cursor=pointer]:
+          - /url: index.html
+        - button "Выйти" [ref=e7] [cursor=pointer]
+  - main [ref=e8]:
+    - generic [ref=e9]:
+      - generic [ref=e10]:
+        - paragraph [ref=e11]: Локальная админка
+        - heading "Управление ассортиментом" [level=1] [ref=e12]
+        - paragraph [ref=e13]: Все изменения сохраняются локально на вашем Mac в браузере. Клиентская витрина читает эти данные автоматически.
+      - generic [ref=e14]:
+        - button "Добавить категорию" [ref=e15] [cursor=pointer]
+        - button "Добавить товар" [ref=e16] [cursor=pointer]
+        - button "Экспорт JSON" [ref=e17] [cursor=pointer]
+        - button "Сбросить к тестовым данным" [ref=e18] [cursor=pointer]
+    - generic [ref=e19]:
+      - complementary [ref=e20]:
+        - generic [ref=e21]:
+          - generic [ref=e22]:
+            - heading "Категории и товары" [level=2] [ref=e23]
+            - paragraph [ref=e24]: Выберите товар для редактирования.
+          - button "Новая категория 0 шт." [ref=e27] [cursor=pointer]:
+            - generic [ref=e28]: Новая категория
+            - generic [ref=e29]: 0 шт.
+        - generic [ref=e31]:
+          - generic [ref=e32]:
+            - heading "Пароль входа" [level=2] [ref=e33]
+            - paragraph [ref=e34]: Скрытый вход на сайте использует этот пароль.
+          - generic [ref=e35]:
+            - generic [ref=e36]:
+              - generic [ref=e37]: Новый пароль
+              - textbox "Новый пароль" [ref=e38]:
+                - /placeholder: Введите новый пароль
+            - button "Сменить пароль" [ref=e39] [cursor=pointer]
+            - paragraph [ref=e40]: "Текущий вход скрыт на клиентской странице: двойной клик по названию в футере или скрытая кнопка внизу справа."
+      - generic [ref=e41]:
+        - generic [ref=e42]:
+          - generic [ref=e43]:
+            - heading "Категория" [level=2] [ref=e44]
+            - paragraph [ref=e45]: Настройки активной категории каталога.
+          - generic [ref=e46]:
+            - generic [ref=e47]:
+              - generic [ref=e48]: Технический ID
+              - textbox "Технический ID" [ref=e49]:
+                - /placeholder: disposables
+                - text: новая-категория
+            - generic [ref=e50]:
+              - generic [ref=e51]: Подзаголовок
+              - textbox "Подзаголовок" [ref=e52]:
+                - /placeholder: Каталог
+                - text: Каталог
+            - generic [ref=e53]:
+              - generic [ref=e54]: Название категории
+              - textbox "Название категории" [ref=e55]:
+                - /placeholder: Одноразки
+                - text: Новая категория
+            - generic [ref=e56]:
+              - button "Сохранить категорию" [ref=e57] [cursor=pointer]
+              - button "Удалить категорию" [ref=e58] [cursor=pointer]
+        - generic [ref=e59]:
+          - generic [ref=e60]:
+            - heading "Товар" [level=2] [ref=e61]
+            - paragraph [ref=e62]: Поля ниже управляют карточкой и модальным окном.
+          - generic [ref=e63]:
+            - generic [ref=e64]:
+              - generic [ref=e65]: ID товара
+              - textbox "ID товара" [disabled] [ref=e66]:
+                - /placeholder: elf-bar-bc5000
+            - generic [ref=e67]:
+              - generic [ref=e68]: Название
+              - textbox "Название" [disabled] [ref=e69]:
+                - /placeholder: Название товара
+            - generic [ref=e70]:
+              - generic [ref=e71]: Тип
+              - textbox "Тип" [disabled] [ref=e72]:
+                - /placeholder: Одноразка / Pod-система / Жидкость
+            - generic [ref=e73]:
+              - generic [ref=e74]:
+                - generic [ref=e75]: Статус
+                - combobox "Статус" [disabled] [ref=e76]:
+                  - option "В наличии" [selected]
+                  - option "Мало"
+                  - option "Нет в наличии"
+              - generic [ref=e77]:
+                - generic [ref=e78]: Подпись статуса
+                - textbox "Подпись статуса" [disabled] [ref=e79]:
+                  - /placeholder: В наличии
+                  - text: В наличии
+            - generic [ref=e80]:
+              - generic [ref=e81]: Короткое описание карточки
+              - textbox "Короткое описание карточки" [disabled] [ref=e82]:
+                - /placeholder: Короткий текст для карточки
+            - generic [ref=e83]:
+              - generic [ref=e84]: Полное описание модалки
+              - textbox "Полное описание модалки" [disabled] [ref=e85]:
+                - /placeholder: Подробное описание товара
+            - generic [ref=e86]:
+              - generic [ref=e87]:
+                - generic [ref=e88]: Путь к изображению
+                - textbox "Путь к изображению" [disabled] [ref=e89]:
+                  - /placeholder: img/elfbar.jpg
+              - generic [ref=e90]:
+                - generic [ref=e91]: CSS-класс визуала
+                - textbox "CSS-класс визуала" [disabled] [ref=e92]:
+                  - /placeholder: art-neo
+            - generic [ref=e93]:
+              - generic [ref=e94]: Текст для фолбэка
+              - textbox "Текст для фолбэка" [disabled] [ref=e95]:
+                - /placeholder: ELF BAR
+            - generic [ref=e96]:
+              - generic [ref=e97]:
+                - generic [ref=e98]: Вкусы
+                - textbox "Вкусы" [disabled] [ref=e99]:
+                  - /placeholder: Каждый вкус с новой строки
+              - generic [ref=e100]:
+                - generic [ref=e101]: Конфигурации
+                - textbox "Конфигурации" [disabled] [ref=e102]:
+                  - /placeholder: Каждую характеристику с новой строки
+            - generic [ref=e103]:
+              - button "Сохранить товар" [ref=e104] [cursor=pointer]
+              - button "Удалить товар" [disabled] [ref=e105] [cursor=pointer]

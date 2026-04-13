@@ -1,0 +1,188 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "PUFF LAB" [ref=e4] [cursor=pointer]:
+        - /url: "#top"
+      - button "Открыть меню" [ref=e5] [cursor=pointer]
+  - main [ref=e9]:
+    - generic [ref=e11]:
+      - generic [ref=e12]: Каталог для клиента
+      - img "Логотип Puff Lab" [ref=e13]
+      - heading "Puff Lab Vape" [level=1] [ref=e14]
+      - paragraph [ref=e15]: Твой стиль. Твой вкус. Твоя атмосфера.
+      - link "Смотреть каталог" [ref=e16] [cursor=pointer]:
+        - /url: "#disposables"
+        - generic [ref=e17]: Смотреть каталог
+    - generic [ref=e19]:
+      - generic [ref=e20]:
+        - paragraph [ref=e21]: Каталог
+        - heading "Одноразки" [level=2] [ref=e22]
+      - generic [ref=e23]:
+        - article [ref=e24]:
+          - generic [ref=e26]:
+            - generic [ref=e27]: Одноразка
+            - generic [ref=e28]: В наличии
+          - heading "Elf Bar BC5000" [level=3] [ref=e29]
+          - paragraph [ref=e30]: Популярная линейка с яркой вкусопередачей и узнаваемой подачей на витрине.
+          - button "Подробнее" [ref=e31] [cursor=pointer]
+        - article [ref=e32]:
+          - generic [ref=e34]:
+            - generic [ref=e35]: Одноразка
+            - generic [ref=e36]: Нет в наличии
+          - heading "GTM Bar" [level=3] [ref=e37]
+          - paragraph [ref=e38]: Компактная позиция с мягкой тягой и спокойной визуальной подачей.
+          - button "Подробнее" [ref=e39] [cursor=pointer]
+        - article [ref=e40]:
+          - generic [ref=e42]: LOST MARY
+          - generic [ref=e43]:
+            - generic [ref=e44]: Одноразка
+            - generic [ref=e45]: В наличии
+          - heading "Lost Mary MO5000" [level=3] [ref=e46]
+          - paragraph [ref=e47]: Премиальный визуал, насыщенные вкусы и более эффектная карточка для каталога.
+          - button "Подробнее" [ref=e48] [cursor=pointer]
+        - article [ref=e49]:
+          - generic [ref=e51]: HQD
+          - generic [ref=e52]:
+            - generic [ref=e53]: Одноразка
+            - generic [ref=e54]: Мало
+          - heading "HQD Ultra Max" [level=3] [ref=e55]
+          - paragraph [ref=e56]: Уверенная узнаваемая позиция с понятной подачей для постоянных клиентов.
+          - button "Подробнее" [ref=e57] [cursor=pointer]
+        - article [ref=e58]:
+          - generic [ref=e60]: VOZOL
+          - generic [ref=e61]:
+            - generic [ref=e62]: Одноразка
+            - generic [ref=e63]: В наличии
+          - heading "Vozol Gear Power" [level=3] [ref=e64]
+          - paragraph [ref=e65]: Более яркая карточка для ассортимента с упором на современную линейку.
+          - button "Подробнее" [ref=e66] [cursor=pointer]
+        - article [ref=e67]:
+          - generic [ref=e69]: CHILLAX
+          - generic [ref=e70]:
+            - generic [ref=e71]: Одноразка
+            - generic [ref=e72]: В наличии
+          - heading "Chillax Neo" [level=3] [ref=e73]
+          - paragraph [ref=e74]: Спокойная по тону карточка, хорошо балансирует более яркие товары в сетке.
+          - button "Подробнее" [ref=e75] [cursor=pointer]
+    - generic [ref=e76]:
+      - generic [ref=e77]:
+        - paragraph [ref=e78]: Ассортимент
+        - heading "Pod-системы" [level=2] [ref=e79]
+      - generic [ref=e80]:
+        - article [ref=e81]:
+          - generic [ref=e83]: ORION
+          - generic [ref=e84]:
+            - generic [ref=e85]: Pod-система
+            - generic [ref=e86]: В наличии
+          - heading "Lost Vape Orion" [level=3] [ref=e87]
+          - paragraph [ref=e88]: Надёжная pod-система с премиальным ощущением и понятным позиционированием.
+          - button "Подробнее" [ref=e89] [cursor=pointer]
+        - article [ref=e90]:
+          - generic [ref=e92]: XROS
+          - generic [ref=e93]:
+            - generic [ref=e94]: Pod-система
+            - generic [ref=e95]: В наличии
+          - heading "Vaporesso XROS 3" [level=3] [ref=e96]
+          - paragraph [ref=e97]: Одна из самых универсальных pod-систем с понятной тягой и хорошей передачей вкуса.
+          - button "Подробнее" [ref=e98] [cursor=pointer]
+        - article [ref=e99]:
+          - generic [ref=e101]: CALIBURN
+          - generic [ref=e102]:
+            - generic [ref=e103]: Pod-система
+            - generic [ref=e104]: Мало
+          - heading "Uwell Caliburn A3" [level=3] [ref=e105]
+          - paragraph [ref=e106]: Лёгкая и удобная pod-система для тех, кто ищет аккуратный повседневный вариант.
+          - button "Подробнее" [ref=e107] [cursor=pointer]
+    - generic [ref=e108]:
+      - generic [ref=e109]:
+        - paragraph [ref=e110]: Линейки
+        - heading "Жидкости" [level=2] [ref=e111]
+      - generic [ref=e112]:
+        - article [ref=e113]:
+          - generic [ref=e115]: DUALL
+          - generic [ref=e116]:
+            - generic [ref=e117]: Жидкость
+            - generic [ref=e118]: В наличии
+          - heading "Duall Salt" [level=3] [ref=e119]
+          - paragraph [ref=e120]: Яркие вкусы и мягкая тяга для повседневного использования.
+          - button "Подробнее" [ref=e121] [cursor=pointer]
+        - article [ref=e122]:
+          - generic [ref=e124]: CHASER
+          - generic [ref=e125]:
+            - generic [ref=e126]: Жидкость
+            - generic [ref=e127]: В наличии
+          - heading "Chaser Salt" [level=3] [ref=e128]
+          - paragraph [ref=e129]: Сбалансированная линейка со спокойной подачей и чистым визуалом.
+          - button "Подробнее" [ref=e130] [cursor=pointer]
+        - article [ref=e131]:
+          - generic [ref=e133]: BLACK MINT
+          - generic [ref=e134]:
+            - generic [ref=e135]: Жидкость
+            - generic [ref=e136]: В наличии
+          - heading "Black Mint Salt" [level=3] [ref=e137]
+          - paragraph [ref=e138]: Более свежая и контрастная карточка для линейки с мятным характером.
+          - button "Подробнее" [ref=e139] [cursor=pointer]
+    - generic [ref=e140]:
+      - generic [ref=e141]:
+        - paragraph [ref=e142]: Сопутствующее
+        - heading "Расходники" [level=2] [ref=e143]
+      - generic [ref=e144]:
+        - article [ref=e145]:
+          - generic [ref=e147]: XROS 0.8
+          - generic [ref=e148]:
+            - generic [ref=e149]: Расходник
+            - generic [ref=e150]: В наличии
+          - heading "Испаритель XROS 0.8" [level=3] [ref=e151]
+          - paragraph [ref=e152]: Хорошая передача вкуса и понятная позиция для владельцев линейки XROS.
+          - button "Подробнее" [ref=e153] [cursor=pointer]
+        - article [ref=e154]:
+          - generic [ref=e156]: A3 POD
+          - generic [ref=e157]:
+            - generic [ref=e158]: Расходник
+            - generic [ref=e159]: В наличии
+          - heading "Картридж Caliburn A3" [level=3] [ref=e160]
+          - paragraph [ref=e161]: Удобный расходник под отдельную линейку устройств, хорошо дополняет клиентский каталог.
+          - button "Подробнее" [ref=e162] [cursor=pointer]
+        - article [ref=e163]:
+          - generic [ref=e165]: ORION COIL
+          - generic [ref=e166]:
+            - generic [ref=e167]: Расходник
+            - generic [ref=e168]: Мало
+          - heading "Коил Orion Mesh" [level=3] [ref=e169]
+          - paragraph [ref=e170]: Небольшой, но важный расходник для тех, кто уже пользуется более продвинутыми устройствами.
+          - button "Подробнее" [ref=e171] [cursor=pointer]
+    - generic [ref=e172]:
+      - generic [ref=e173]:
+        - paragraph [ref=e174]: Полка
+        - heading "Табаки" [level=2] [ref=e175]
+      - generic [ref=e176]:
+        - article [ref=e177]:
+          - generic [ref=e179]: DARKSIDE
+          - generic [ref=e180]:
+            - generic [ref=e181]: Табак
+            - generic [ref=e182]: В наличии
+          - heading "Darkside Core" [level=3] [ref=e183]
+          - paragraph [ref=e184]: Насыщенная крепкая линейка для тех, кто любит узнаваемую плотную подачу.
+          - button "Подробнее" [ref=e185] [cursor=pointer]
+        - article [ref=e186]:
+          - generic [ref=e188]: BLACKBURN
+          - generic [ref=e189]:
+            - generic [ref=e190]: Табак
+            - generic [ref=e191]: В наличии
+          - heading "Blackburn" [level=3] [ref=e192]
+          - paragraph [ref=e193]: Сбалансированная линейка для тех, кому нужен выразительный, но более мягкий профиль.
+          - button "Подробнее" [ref=e194] [cursor=pointer]
+  - contentinfo [ref=e195]:
+    - generic [ref=e197]:
+      - heading "Puff Lab Vape" [level=3] [ref=e198]
+      - paragraph [ref=e199]: г. Минск, ул. Примерная 123
+      - paragraph [ref=e200]: "Тел: +375 (XX) XXX-XX-XX"
+      - paragraph [ref=e201]: "Instagram: @pufflab"
+      - paragraph [ref=e202]: "УНП: 123456789"
+      - paragraph [ref=e203]: Сайт предназначен для ознакомления клиента с текущим ассортиментом и дизайном каталога.
+  - generic:
+    - dialog:
+      - button: ×
+      - generic:
+        - paragraph: "Тел: +375 (XX) XXX-XX-XX"
+        - paragraph: Сайт сейчас настроен как клиентский каталог ассортимента.

@@ -1,0 +1,208 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "PUFF LAB ADMIN" [ref=e4] [cursor=pointer]:
+        - /url: index.html
+      - generic [ref=e5]:
+        - link "К сайту" [ref=e6] [cursor=pointer]:
+          - /url: index.html
+        - button "Выйти" [ref=e7] [cursor=pointer]
+  - main [ref=e8]:
+    - generic [ref=e9]:
+      - generic [ref=e10]:
+        - paragraph [ref=e11]: Локальная админка
+        - heading "Управление ассортиментом" [level=1] [ref=e12]
+        - paragraph [ref=e13]: Все изменения сохраняются локально на вашем Mac в браузере. Клиентская витрина читает эти данные автоматически.
+      - generic [ref=e14]:
+        - button "Добавить категорию" [ref=e15] [cursor=pointer]
+        - button "Добавить товар" [ref=e16] [cursor=pointer]
+        - button "Экспорт JSON" [ref=e17] [cursor=pointer]
+        - button "Сбросить к тестовым данным" [ref=e18] [cursor=pointer]
+    - generic [ref=e19]:
+      - complementary [ref=e20]:
+        - generic [ref=e21]:
+          - generic [ref=e22]:
+            - heading "Категории и товары" [level=2] [ref=e23]
+            - paragraph [ref=e24]: Выберите товар для редактирования.
+          - generic [ref=e25]:
+            - generic [ref=e26]:
+              - button "Одноразки 6 шт." [ref=e27] [cursor=pointer]:
+                - generic [ref=e28]: Одноразки
+                - generic [ref=e29]: 6 шт.
+              - generic [ref=e30]:
+                - button "Elf Bar BC5000 В наличии" [ref=e31] [cursor=pointer]:
+                  - generic [ref=e32]: Elf Bar BC5000
+                  - generic [ref=e33]: В наличии
+                - button "GTM Bar Нет в наличии" [ref=e34] [cursor=pointer]:
+                  - generic [ref=e35]: GTM Bar
+                  - generic [ref=e36]: Нет в наличии
+                - button "Lost Mary MO5000 В наличии" [ref=e37] [cursor=pointer]:
+                  - generic [ref=e38]: Lost Mary MO5000
+                  - generic [ref=e39]: В наличии
+                - button "HQD Ultra Max Мало" [ref=e40] [cursor=pointer]:
+                  - generic [ref=e41]: HQD Ultra Max
+                  - generic [ref=e42]: Мало
+                - button "Vozol Gear Power В наличии" [ref=e43] [cursor=pointer]:
+                  - generic [ref=e44]: Vozol Gear Power
+                  - generic [ref=e45]: В наличии
+                - button "Chillax Neo В наличии" [ref=e46] [cursor=pointer]:
+                  - generic [ref=e47]: Chillax Neo
+                  - generic [ref=e48]: В наличии
+            - generic [ref=e49]:
+              - button "Pod-системы 3 шт." [ref=e50] [cursor=pointer]:
+                - generic [ref=e51]: Pod-системы
+                - generic [ref=e52]: 3 шт.
+              - generic [ref=e53]:
+                - button "Lost Vape Orion В наличии" [ref=e54] [cursor=pointer]:
+                  - generic [ref=e55]: Lost Vape Orion
+                  - generic [ref=e56]: В наличии
+                - button "Vaporesso XROS 3 В наличии" [ref=e57] [cursor=pointer]:
+                  - generic [ref=e58]: Vaporesso XROS 3
+                  - generic [ref=e59]: В наличии
+                - button "Uwell Caliburn A3 Мало" [ref=e60] [cursor=pointer]:
+                  - generic [ref=e61]: Uwell Caliburn A3
+                  - generic [ref=e62]: Мало
+            - generic [ref=e63]:
+              - button "Жидкости 3 шт." [ref=e64] [cursor=pointer]:
+                - generic [ref=e65]: Жидкости
+                - generic [ref=e66]: 3 шт.
+              - generic [ref=e67]:
+                - button "Duall Salt В наличии" [ref=e68] [cursor=pointer]:
+                  - generic [ref=e69]: Duall Salt
+                  - generic [ref=e70]: В наличии
+                - button "Chaser Salt В наличии" [ref=e71] [cursor=pointer]:
+                  - generic [ref=e72]: Chaser Salt
+                  - generic [ref=e73]: В наличии
+                - button "Black Mint Salt В наличии" [ref=e74] [cursor=pointer]:
+                  - generic [ref=e75]: Black Mint Salt
+                  - generic [ref=e76]: В наличии
+            - generic [ref=e77]:
+              - button "Расходники 3 шт." [ref=e78] [cursor=pointer]:
+                - generic [ref=e79]: Расходники
+                - generic [ref=e80]: 3 шт.
+              - generic [ref=e81]:
+                - button "Испаритель XROS 0.8 В наличии" [ref=e82] [cursor=pointer]:
+                  - generic [ref=e83]: Испаритель XROS 0.8
+                  - generic [ref=e84]: В наличии
+                - button "Картридж Caliburn A3 В наличии" [ref=e85] [cursor=pointer]:
+                  - generic [ref=e86]: Картридж Caliburn A3
+                  - generic [ref=e87]: В наличии
+                - button "Коил Orion Mesh Мало" [ref=e88] [cursor=pointer]:
+                  - generic [ref=e89]: Коил Orion Mesh
+                  - generic [ref=e90]: Мало
+            - generic [ref=e91]:
+              - button "Табаки 2 шт." [ref=e92] [cursor=pointer]:
+                - generic [ref=e93]: Табаки
+                - generic [ref=e94]: 2 шт.
+              - generic [ref=e95]:
+                - button "Darkside Core В наличии" [ref=e96] [cursor=pointer]:
+                  - generic [ref=e97]: Darkside Core
+                  - generic [ref=e98]: В наличии
+                - button "Blackburn В наличии" [ref=e99] [cursor=pointer]:
+                  - generic [ref=e100]: Blackburn
+                  - generic [ref=e101]: В наличии
+        - generic [ref=e102]:
+          - generic [ref=e103]:
+            - heading "Пароль входа" [level=2] [ref=e104]
+            - paragraph [ref=e105]: Скрытый вход на сайте использует этот пароль.
+          - generic [ref=e106]:
+            - generic [ref=e107]:
+              - generic [ref=e108]: Новый пароль
+              - textbox "Новый пароль" [ref=e109]:
+                - /placeholder: Введите новый пароль
+            - button "Сменить пароль" [ref=e110] [cursor=pointer]
+            - paragraph [ref=e111]: "Текущий вход скрыт на клиентской странице: двойной клик по названию в футере или скрытая кнопка внизу справа."
+      - generic [ref=e112]:
+        - generic [ref=e113]:
+          - generic [ref=e114]:
+            - heading "Категория" [level=2] [ref=e115]
+            - paragraph [ref=e116]: Настройки активной категории каталога.
+          - generic [ref=e117]:
+            - generic [ref=e118]:
+              - generic [ref=e119]: Технический ID
+              - textbox "Технический ID" [ref=e120]:
+                - /placeholder: disposables
+                - text: disposables
+            - generic [ref=e121]:
+              - generic [ref=e122]: Подзаголовок
+              - textbox "Подзаголовок" [ref=e123]:
+                - /placeholder: Каталог
+                - text: Каталог
+            - generic [ref=e124]:
+              - generic [ref=e125]: Название категории
+              - textbox "Название категории" [ref=e126]:
+                - /placeholder: Одноразки
+                - text: Одноразки
+            - generic [ref=e127]:
+              - button "Сохранить категорию" [ref=e128] [cursor=pointer]
+              - button "Удалить категорию" [ref=e129] [cursor=pointer]
+        - generic [ref=e130]:
+          - generic [ref=e131]:
+            - heading "Товар" [level=2] [ref=e132]
+            - paragraph [ref=e133]: Поля ниже управляют карточкой и модальным окном.
+          - generic [ref=e134]:
+            - generic [ref=e135]:
+              - generic [ref=e136]: ID товара
+              - textbox "ID товара" [ref=e137]:
+                - /placeholder: elf-bar-bc5000
+                - text: elf-bar-bc5000
+            - generic [ref=e138]:
+              - generic [ref=e139]: Название
+              - textbox "Название" [ref=e140]:
+                - /placeholder: Название товара
+                - text: Elf Bar BC5000
+            - generic [ref=e141]:
+              - generic [ref=e142]: Тип
+              - textbox "Тип" [ref=e143]:
+                - /placeholder: Одноразка / Pod-система / Жидкость
+                - text: Одноразка
+            - generic [ref=e144]:
+              - generic [ref=e145]:
+                - generic [ref=e146]: Статус
+                - combobox "Статус" [ref=e147]:
+                  - option "В наличии" [selected]
+                  - option "Мало"
+                  - option "Нет в наличии"
+              - generic [ref=e148]:
+                - generic [ref=e149]: Подпись статуса
+                - textbox "Подпись статуса" [ref=e150]:
+                  - /placeholder: В наличии
+                  - text: В наличии
+            - generic [ref=e151]:
+              - generic [ref=e152]: Короткое описание карточки
+              - textbox "Короткое описание карточки" [ref=e153]:
+                - /placeholder: Короткий текст для карточки
+                - text: Популярная линейка с яркой вкусопередачей и узнаваемой подачей на витрине.
+            - generic [ref=e154]:
+              - generic [ref=e155]: Полное описание модалки
+              - textbox "Полное описание модалки" [ref=e156]:
+                - /placeholder: Подробное описание товара
+                - text: Один из самых понятных и востребованных вариантов для базовой витрины.
+            - generic [ref=e157]:
+              - generic [ref=e158]:
+                - generic [ref=e159]: Путь к изображению
+                - textbox "Путь к изображению" [ref=e160]:
+                  - /placeholder: img/elfbar.jpg
+                  - text: img/elfbar.jpg
+              - generic [ref=e161]:
+                - generic [ref=e162]: CSS-класс визуала
+                - textbox "CSS-класс визуала" [ref=e163]:
+                  - /placeholder: art-neo
+            - generic [ref=e164]:
+              - generic [ref=e165]: Текст для фолбэка
+              - textbox "Текст для фолбэка" [ref=e166]:
+                - /placeholder: ELF BAR
+            - generic [ref=e167]:
+              - generic [ref=e168]:
+                - generic [ref=e169]: Вкусы
+                - textbox "Вкусы" [ref=e170]:
+                  - /placeholder: Каждый вкус с новой строки
+                  - text: Mango Cola Strawberry Blue Razz Lemon Watermelon Ice
+              - generic [ref=e171]:
+                - generic [ref=e172]: Конфигурации
+                - textbox "Конфигурации" [ref=e173]:
+                  - /placeholder: Каждую характеристику с новой строки
+                  - text: "До 5000 затяжек USB Type-C Крепость: 2% Компактный формат"
+            - generic [ref=e174]:
+              - button "Сохранить товар" [ref=e175] [cursor=pointer]
+              - button "Удалить товар" [ref=e176] [cursor=pointer]

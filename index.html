@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Puff Lab Vape</title>
+    <link rel="icon" href="img/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+    <header class="site-header">
+        <div class="header-container">
+            <a href="#top" class="logo">PUFF LAB</a>
+
+            <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav id="nav">
+                <a href="#top">Главная</a>
+                <a href="#disposables">Одноразки</a>
+                <a href="#pods">Pod-системы</a>
+                <a href="#liquids">Жидкости</a>
+                <a href="#consumables">Расходники</a>
+                <a href="#tobacco">Табаки</a>
+                <a href="#footer">Контакты</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <div class="hero-badge">Каталог для клиента</div>
+                <img src="img/logo.png" class="hero-logo" alt="Логотип Puff Lab">
+                <h1>Puff Lab Vape</h1>
+                <p>Твой стиль. Твой вкус. Твоя атмосфера.</p>
+                <a class="scroll-down" href="#disposables">
+                    <span>Смотреть каталог</span>
+                    <div class="arrow"></div>
+                </a>
+            </div>
+        </section>
+
+        <div id="catalog-root"></div>
+    </main>
+
+    <footer id="footer">
+        <div class="footer-container">
+            <div class="footer-left">
+                <h3 id="footer-logo">Puff Lab Vape</h3>
+                <p>г. Минск, ул.Михаила Савицкого 3</p>
+                <p>Тел: +375 (XX) XXX-XX-XX</p>
+                <p>Instagram: @pufflab</p>
+                <p>УНП: 123456789</p>
+                <p class="footer-note">Сайт предназначен для ознакомления клиента с текущим ассортиментом и дизайном каталога.</p>
+                <button id="admin-entry" class="admin-entry" type="button" aria-label="Вход администратора"></button>
+            </div>
+        </div>
+    </footer>
+
+    <div id="modal" class="modal" aria-hidden="true">
+        <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+            <button class="close" type="button" aria-label="Закрыть окно">&times;</button>
+
+            <div class="modal-media">
+                <img id="modal-img" class="modal-img" alt="">
+                <div id="modal-fallback" class="modal-fallback" hidden>
+                    <span id="modal-fallback-text"></span>
+                </div>
+            </div>
+
+            <div class="modal-chips">
+                <span id="modal-type" class="modal-chip"></span>
+                <span id="modal-status" class="modal-chip modal-status"></span>
+            </div>
+
+            <h2 id="modal-title"></h2>
+            <p id="modal-description" class="modal-description"></p>
+
+            <div class="modal-groups">
+                <div class="modal-group">
+                    <h3 class="modal-group-title">Вкусы</h3>
+                    <ul id="modal-flavors" class="modal-list"></ul>
+                    <p id="modal-flavors-empty" class="modal-empty" hidden>Вкусы пока не заполнены.</p>
+                </div>
+
+                <div class="modal-group">
+                    <h3 class="modal-group-title">Конфигурация</h3>
+                    <ul id="modal-configs" class="modal-list"></ul>
+                    <p id="modal-configs-empty" class="modal-empty" hidden>Конфигурация пока не заполнена.</p>
+                </div>
+            </div>
+
+            <div class="modal-footer">
+                <p>Тел: +375 (XX) XXX-XX-XX</p>
+                <p class="note">Для обновления каталога достаточно редактировать файл <strong>products.js</strong>.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="products.js"></script>
+    <script src="catalog-store.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

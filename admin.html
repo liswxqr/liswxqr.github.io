@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Puff Lab Admin</title>
+    <link rel="icon" href="img/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="admin-page">
+    <header class="site-header scrolled">
+        <div class="header-container">
+            <a href="index.html" class="logo">PUFF LAB ADMIN</a>
+
+            <div class="admin-header-actions">
+                <a href="index.html" class="admin-link-btn">К сайту</a>
+                <button id="logout-admin" class="admin-link-btn admin-link-btn-danger" type="button">Выйти</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="admin-shell">
+        <section class="admin-intro">
+            <div>
+                <p class="section-kicker">Локальная админка</p>
+                <h1 class="admin-title">Управление ассортиментом</h1>
+                <p class="admin-subtitle">Все изменения сохраняются локально на вашем Mac в браузере. Клиентская витрина читает эти данные автоматически.</p>
+            </div>
+
+            <div class="admin-actions">
+                <button id="add-section-btn" class="admin-primary-btn" type="button">Добавить категорию</button>
+                <button id="add-product-btn" class="admin-secondary-btn" type="button">Добавить товар</button>
+                <button id="export-btn" class="admin-secondary-btn" type="button">Экспорт JSON</button>
+                <button id="reset-btn" class="admin-danger-btn" type="button">Сбросить к тестовым данным</button>
+            </div>
+        </section>
+
+        <section class="admin-grid">
+            <aside class="admin-sidebar">
+                <div class="admin-card">
+                    <div class="admin-card-head">
+                        <h2>Категории и товары</h2>
+                        <p>Выберите товар для редактирования.</p>
+                    </div>
+                    <div id="admin-sections" class="admin-sections"></div>
+                </div>
+
+                <div class="admin-card">
+                    <div class="admin-card-head">
+                        <h2>Пароль входа</h2>
+                        <p>Скрытый вход на сайте использует этот пароль.</p>
+                    </div>
+
+                    <form id="password-form" class="admin-form admin-form-compact">
+                        <label class="admin-field">
+                            <span>Новый пароль</span>
+                            <input id="admin-password-input" type="text" placeholder="Введите новый пароль">
+                        </label>
+
+                        <button class="admin-primary-btn" type="submit">Сменить пароль</button>
+                        <p class="admin-hint">Текущий вход скрыт на клиентской странице: двойной клик по названию в футере или скрытая кнопка внизу справа.</p>
+                    </form>
+                </div>
+            </aside>
+
+            <section class="admin-editor">
+                <div class="admin-card">
+                    <div class="admin-card-head">
+                        <h2>Категория</h2>
+                        <p>Настройки активной категории каталога.</p>
+                    </div>
+
+                    <form id="section-form" class="admin-form">
+                        <label class="admin-field">
+                            <span>Технический ID</span>
+                            <input id="section-id" type="text" placeholder="disposables">
+                        </label>
+
+                        <label class="admin-field">
+                            <span>Подзаголовок</span>
+                            <input id="section-kicker" type="text" placeholder="Каталог">
+                        </label>
+
+                        <label class="admin-field">
+                            <span>Название категории</span>
+                            <input id="section-title" type="text" placeholder="Одноразки">
+                        </label>
+
+                        <div class="admin-inline-actions">
+                            <button class="admin-primary-btn" type="submit">Сохранить категорию</button>
+                            <button id="delete-section-btn" class="admin-danger-btn" type="button">Удалить категорию</button>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="admin-card">
+                    <div class="admin-card-head">
+                        <h2>Товар</h2>
+                        <p>Поля ниже управляют карточкой и модальным окном.</p>
+                    </div>
+
+                    <form id="product-form" class="admin-form">
+                        <label class="admin-field">
+                            <span>ID товара</span>
+                            <input id="product-id" type="text" placeholder="elf-bar-bc5000">
+                        </label>
+
+                        <label class="admin-field">
+                            <span>Название</span>
+                            <input id="product-title" type="text" placeholder="Название товара">
+                        </label>
+
+                        <label class="admin-field">
+                            <span>Тип</span>
+                            <input id="product-type" type="text" placeholder="Одноразка / Pod-система / Жидкость">
+                        </label>
+
+                        <div class="admin-two-columns">
+                            <label class="admin-field">
+                                <span>Статус</span>
+                                <select id="product-state">
+                                    <option value="in-stock">В наличии</option>
+                                    <option value="few-stock">Мало</option>
+                                    <option value="out-stock">Нет в наличии</option>
+                                </select>
+                            </label>
+
+                            <label class="admin-field">
+                                <span>Подпись статуса</span>
+                                <input id="product-status-label" type="text" placeholder="В наличии">
+                            </label>
+                        </div>
+
+                        <label class="admin-field">
+                            <span>Короткое описание карточки</span>
+                            <textarea id="product-short-description" rows="3" placeholder="Короткий текст для карточки"></textarea>
+                        </label>
+
+                        <label class="admin-field">
+                            <span>Полное описание модалки</span>
+                            <textarea id="product-full-description" rows="4" placeholder="Подробное описание товара"></textarea>
+                        </label>
+
+                        <div class="admin-two-columns">
+                            <label class="admin-field">
+                                <span>Путь к изображению</span>
+                                <input id="product-image" type="text" placeholder="img/elfbar.jpg">
+                            </label>
+
+                            <label class="admin-field">
+                                <span>CSS-класс визуала</span>
+                                <input id="product-visual-class" type="text" placeholder="art-neo">
+                            </label>
+                        </div>
+
+                        <label class="admin-field">
+                            <span>Текст для фолбэка</span>
+                            <input id="product-fallback-text" type="text" placeholder="ELF BAR">
+                        </label>
+
+                        <div class="admin-two-columns">
+                            <label class="admin-field">
+                                <span>Вкусы</span>
+                                <textarea id="product-flavors" rows="8" placeholder="Каждый вкус с новой строки"></textarea>
+                            </label>
+
+                            <label class="admin-field">
+                                <span>Конфигурации</span>
+                                <textarea id="product-configurations" rows="8" placeholder="Каждую характеристику с новой строки"></textarea>
+                            </label>
+                        </div>
+
+                        <div class="admin-inline-actions">
+                            <button class="admin-primary-btn" type="submit">Сохранить товар</button>
+                            <button id="delete-product-btn" class="admin-danger-btn" type="button">Удалить товар</button>
+                        </div>
+                    </form>
+                </div>
+            </section>
+        </section>
+    </main>
+
+    <script src="products.js"></script>
+    <script src="catalog-store.js"></script>
+    <script src="admin.js"></script>
+</body>
+</html>

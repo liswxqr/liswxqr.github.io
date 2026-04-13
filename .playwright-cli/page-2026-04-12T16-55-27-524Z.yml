@@ -1,0 +1,53 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "PUFF LAB" [ref=e4] [cursor=pointer]:
+        - /url: "#top"
+      - navigation [ref=e5]:
+        - link "Главная" [ref=e6] [cursor=pointer]:
+          - /url: "#top"
+        - link "Одноразки" [ref=e7] [cursor=pointer]:
+          - /url: "#disposables"
+        - link "Pod-системы" [ref=e8] [cursor=pointer]:
+          - /url: "#pods"
+        - link "Жидкости" [ref=e9] [cursor=pointer]:
+          - /url: "#liquids"
+        - link "Расходники" [ref=e10] [cursor=pointer]:
+          - /url: "#consumables"
+        - link "Табаки" [ref=e11] [cursor=pointer]:
+          - /url: "#tobacco"
+        - link "Контакты" [ref=e12] [cursor=pointer]:
+          - /url: "#footer"
+  - main [ref=e13]:
+    - generic [ref=e15]:
+      - generic [ref=e16]: Каталог для клиента
+      - img "Логотип Puff Lab" [ref=e17]
+      - heading "Puff Lab Vape" [level=1] [ref=e18]
+      - paragraph [ref=e19]: Твой стиль. Твой вкус. Твоя атмосфера.
+      - link "Смотреть каталог" [ref=e20] [cursor=pointer]:
+        - /url: "#disposables"
+        - generic [ref=e21]: Смотреть каталог
+  - contentinfo [ref=e23]:
+    - generic [ref=e25]:
+      - heading "Puff Lab Vape" [level=3] [ref=e26]
+      - paragraph [ref=e27]: г. Минск, ул. Примерная 123
+      - paragraph [ref=e28]: "Тел: +375 (XX) XXX-XX-XX"
+      - paragraph [ref=e29]: "Instagram: @pufflab"
+      - paragraph [ref=e30]: "УНП: 123456789"
+      - paragraph [ref=e31]: Сайт предназначен для ознакомления клиента с текущим ассортиментом и дизайном каталога.
+      - paragraph [ref=e32]: Товары теперь собраны в отдельном файле данных, чтобы вы могли обновлять ассортимент с одного устройства.
+      - button "Вход администратора" [ref=e33] [cursor=pointer]
+  - generic:
+    - dialog:
+      - button: ×
+      - generic:
+        - generic:
+          - heading [level=3]: Вкусы
+        - generic:
+          - heading [level=3]: Конфигурация
+      - generic:
+        - paragraph: "Тел: +375 (XX) XXX-XX-XX"
+        - paragraph:
+          - text: Для обновления каталога с вашего Mac достаточно редактировать файл
+          - strong: products.js
+          - text: .
